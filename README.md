@@ -456,6 +456,18 @@ GraphRAG + 4-agent LLM council for biomedical research. Find contradictions, val
 
 ### Security
 
+#### [ENLIL](https://github.com/conchaestradamiguelangel-droid/enlil)
+
+![GitHub stars](https://img.shields.io/github/stars/conchaestradamiguelangel-droid/enlil?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/conchaestradamiguelangel-droid/enlil)
+
+A council of up to 9 independent LLMs deliberates security and high-stakes decisions and issues a post-quantum signed Decree (ML-DSA-87) — dissenting models are recorded, not hidden. Bridges directly into AEGIS (an open-source IDS) for automatic incident escalation, and doubles as an auditable decision trail for EU AI Act compliance.
+
+**Language:** Python
+
+**Author:** [conchaestradamiguelangel-droid](https://github.com/conchaestradamiguelangel-droid)
+
+---
+
 #### [The-CISO-Council](https://github.com/KunalCyber/The-CISO-Council)
 
 ![GitHub stars](https://img.shields.io/github/stars/KunalCyber/The-CISO-Council?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/KunalCyber/The-CISO-Council)
