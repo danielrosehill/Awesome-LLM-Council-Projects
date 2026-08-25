@@ -346,6 +346,14 @@ Boule (Βουλή) — Multi-agent AI council simulating corporate governance. C
 
 **Author:** [aatel-license](https://github.com/aatel-license)
 
+#### [NiraNexus Model Council](https://model-council.niranexus.com)
+
+Production-grade adversarial deliberation engine. Four frontier models cross-examine each other through structured rounds — Independent Opening, Cross-Examination, Rebuttal — producing a single provenance-signed verdict with per-model confidence scores, evidence citations, and documented dissent. Built on OpenRouter. Three execution modes: Standard (300s), Extended (document-grounded, sandbox, one-hour window), Graph (multi-claim decomposition). Mechanical governance: 21 pre-code gates on every commit, circuit breakers on every deliberation, daily model roster audits. Public evidence records. Zero votes — cross-examination only.
+
+**Spec:** [niranexus.com/model-council](https://niranexus.com/model-council) | **Category definition:** [What is adversarial deliberation?](https://niranexus.com/what-is-adversarial-deliberation)
+**Language:** TypeScript
+**Author:** [NiraNexus](https://github.com/NiraNexus)
+
 ---
 
 ### Legal
