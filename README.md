@@ -1,5 +1,7 @@
 # Awesome LLM Council Projects
 
+**Write-up:** [My curated AI indexes on GitHub: what each list covers](https://blog.danielrosehill.com/posts/curated-ai-indexes-awesome-lists-agents-evals-voice-au87cm/)
+
 A curated index of projects in the LLM Council ecosystem — multi-model deliberation systems where multiple LLMs collaborate, debate, and synthesize answers. Inspired by Andrej Karpathy's original [llm-council](https://github.com/karpathy/llm-council).
 
 > **Disclaimer:** This is a point-in-time snapshot (April 2026), non-exhaustive, and does not constitute endorsement of any listed project. Some projects appear in more than one section where they fit multiple buckets.
