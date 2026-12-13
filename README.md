@@ -798,6 +798,16 @@ Multi-LLM council protocol SDK.
 
 ## Skills
 
+### [ai-decision-council](https://github.com/hanadrienli-max/ai-decision-council)
+
+![GitHub stars](https://img.shields.io/github/stars/hanadrienli-max/ai-decision-council?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/hanadrienli-max/ai-decision-council)
+
+Audit-grade council protocol for high-stakes decisions: bridge-assumption alignment before debate, blind multi-model review via free web chats, a non-voting Chair who fact-checks primary sources and keeps a five-tier claim ledger, and per-proposition supermajority votes with preserved dissent. Agent skills plus copy-paste prompts.
+
+**Author:** [hanadrienli-max](https://github.com/hanadrienli-max)
+
+---
+
 ### [autodecision](https://github.com/harshilmathur/autodecision)
 
 ![GitHub stars](https://img.shields.io/github/stars/harshilmathur/autodecision?style=social) ![GitHub last commit](https://img.shields.io/github/last-commit/harshilmathur/autodecision)
